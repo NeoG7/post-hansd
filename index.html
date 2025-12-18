@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<!-- <!DOCTYPE html> - HTML5 баримт бичиг гэдгийг зарлана -->
+
+<html lang="en">
+<!-- <html lang="en"> - HTML баримтын эхлэл, "en" нь англи хэл гэсэн утга -->
+
+<head>
+  <!-- <head> - Хуудасны мета мэдээлэл, холбоос, гарчиг зэрэг агуулна -->
+
+  <meta charset="UTF-8">
+  <!-- <meta charset="UTF-8"> - Монгол үсэг зэрэг олон улсын тэмдэгтүүдийг зөв харуулна -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- <meta name="viewport"> - Гар утсан дээр зөв харагдахын тулд, дэлгэцний өргөнд тохируулна -->
+
+  <title>JSON Server CRUD Test</title>
+  <!-- <title> - Хөтчийн табын гарчиг харагдана -->
+
+  <link rel="stylesheet" href="style.css">
+  <!-- <link rel="stylesheet" href="style.css"> - Гадаад CSS файлыг холбож дизайн өгнө -->
+
+</head>
+<!-- </head> - Head хэсгийн төгсгөл -->
+
+<body>
+  <!-- <body> - Хуудасны харагдах бүх контент энд байрлана -->
+
+  <div class="container">
+    <!-- <div class="container"> - Бүх контентыг агуулах гол хайрцаг, CSS-д "container" class ашиглана -->
+
+    <h1>JSON Server CRUD Test</h1>
+    <!-- <h1> - Хамгийн том гарчиг, хуудасны үндсэн гарчиг -->
+
+    <button id="loadPosts">Load Posts</button>
+    <!-- <button id="loadPosts"> - Posts-уудыг ачаалах товч, JavaScript-д "loadPosts" ID-аар хандана -->
+
+    <ul id="postsList"></ul>
+    <!-- <ul id="postsList"> - Post-уудын жагсаалт харагдах газар, JavaScript динамикаар дүүргэнэ -->
+
+    <h2>Add Post</h2>
+    <!-- <h2> - Дэд гарчиг, шинэ post нэмэх хэсгийн гарчиг -->
+
+    <input type="text" id="title" placeholder="Title">
+    <!-- <input type="text" id="title"> - Текст оруулах талбар, post-ын гарчиг оруулна, placeholder нь заавар харуулна -->
+
+    <input type="text" id="author" placeholder="Author">
+    <!-- <input type="text" id="author"> - Зохиогчийн нэр оруулах талбар -->
+
+    <button id="addPost">Add Post</button>
+    <!-- <button id="addPost"> - Шинэ post нэмэх товч, JavaScript-д "addPost" ID-аар хандана -->
+
+    <h2>Update Post</h2>
+    <!-- <h2> - Post засварлах хэсгийн гарчиг -->
+
+    <input type="text" id="updateId" placeholder="Post ID">
+    <!-- <input type="text" id="updateId"> - Засварлах post-ын ID оруулах талбар -->
+
+    <input type="text" id="updateTitle" placeholder="New Title">
+    <!-- <input type="text" id="updateTitle"> - Шинэ гарчиг оруулах талбар -->
+
+    <input type="text" id="updateAuthor" placeholder="New Author">
+    <!-- <input type="text" id="updateAuthor"> - Шинэ зохиогчийн нэр оруулах талбар -->
+
+    <button id="updatePost">Update Post</button>
+    <!-- <button id="updatePost"> - Post засварлах товч, JavaScript-д "updatePost" ID-аар хандана -->
+
+    <h2>Delete Post</h2>
+    <!-- <h2> - Post устгах хэсгийн гарчиг -->
+
+    <input type="text" id="deleteId" placeholder="Post ID">
+    <!-- <input type="text" id="deleteId"> - Устгах post-ын ID оруулах талбар -->
+
+    <button id="deletePost">Delete Post</button>
+    <!-- <button id="deletePost"> - Post устгах товч, JavaScript-д "deletePost" ID-аар хандана -->
+
+  </div>
+  <!-- </div> - Container хайрцгийн төгсгөл -->
+
+  <script src="script.js"></script>
+  <!-- <script src="script.js"> - Гадаад JavaScript файлыг холбож функционал өгнө -->
+
+</body>
+<!-- </body> - Body хэсгийн төгсгөл -->
+
+</html>
+<!-- </html> - HTML баримтын төгсгөл -->

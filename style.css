@@ -1,0 +1,82 @@
+/* Бүх хуудасны үндсэн загвар */
+body {
+  /* body - HTML-ын <body> элементийг загварчилна */
+  font-family: Arial, sans-serif;
+  /* font-family - Үсгийн фонт сонгох, Arial буюу ерөнхий sans-serif */
+  background: #f5f5f5;
+  /* background - Арын өнгө, саарал өнгө (#f5f5f5) */
+  padding: 20px;
+  /* padding - Дотор талын зай, бүх талаас 20px */
+}
+
+/* Төв хэсгийн хайрцаг */
+.container {
+  /* .container - "container" class-тай элементүүдийг загварчилна */
+  max-width: 600px;
+  /* max-width - Хамгийн их өргөн 600px байна */
+  margin: auto;
+  /* margin: auto - Хуудсыг хөндлөн тэнхлэгээр төвд байрлуулна */
+  background: white;
+  /* background - Цагаан дэвсгэр өнгө */
+  padding: 20px;
+  /* padding - Дотор талын зай 20px */
+  border-radius: 10px;
+  /* border-radius - Булангуудыг 10px-ээр дугуй болгоно */
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  /* box-shadow - Сүүдэр нэмнэ: x-shift, y-shift, blur, өнгө */
+}
+
+/* Гарчиг болон дэд гарчгийн загвар */
+h1, h2 {
+  /* h1, h2 - <h1> болон <h2> элементүүдийг хамтад нь загварчилна */
+  text-align: center;
+  /* text-align - Текстийг төвд байрлуулна */
+}
+
+/* Оруулах талбарын загвар */
+input {
+  /* input - Бүх <input> элементүүдийг загварчилна */
+  display: block;
+  /* display: block - Блок элемент болгож, шинэ мөрөнд эхэлнэ */
+  margin: 5px 0;
+  /* margin - Дээд доод зай 5px, зүүн баруун 0 */
+  padding: 8px;
+  /* padding - Дотор талын зай 8px */
+  width: 100%;
+  /* width - Өргөнийг бүтэн (100%) эзлүүлнэ */
+}
+
+/* Товчны загвар */
+button {
+  /* button - Бүх <button> элементүүдийг загварчилна */
+  margin: 5px 0;
+  /* margin - Дээд доод зай 5px */
+  padding: 8px 12px;
+  /* padding - Дээд/доод 8px, зүүн/баруун 12px зай */
+  cursor: pointer;
+  /* cursor - Хулганы заагч нь гар болж солигдоно */
+  width: 100%;
+  /* width - Өргөнийг бүтэн эзлүүлнэ */
+}
+
+/* Жагсаалтын загвар */
+ul {
+  /* ul - <ul> жагсаалтын элементийг загварчилна */
+  list-style: none;
+  /* list-style - Цэгүүдийг (bullets) арилгана */
+  padding: 0;
+  /* padding - Padding-ийг 0 болгоно */
+  border-top: 1px solid #ccc;
+  /* border-top - Дээд талд 1px өргөн, тод, саарал хүрээ */
+  margin-top: 10px;
+  /* margin-top - Дээд талын зай 10px */
+}
+
+/* Жагсаалтын элемент бүрийн загвар */
+li {
+  /* li - <li> элементүүдийг загварчилна */
+  padding: 5px 0;
+  /* padding - Дээд доод 5px зай */
+  border-bottom: 1px solid #eee;
+  /* border-bottom - Доод талд 1px өргөн, цайвар саарал ялгах шугам */
+}
